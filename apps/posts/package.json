@@ -69,7 +69,7 @@
         "i18n-iso-countries": "7.14.0",
         "lucide-react": "catalog:",
         "moment-timezone": "0.5.45",
-        "papaparse": "5.5.3",
+        "papaparse": "5.7.1",
         "react": "18.3.1",
         "react-dom": "18.3.1",
         "react-router": "catalog:",
